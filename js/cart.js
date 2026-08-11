@@ -1,9 +1,10 @@
 // ===== RAGY 3D — carrito, íconos y checkout =====
 
-// ⚠️ EDITAR: reemplazar por el número de WhatsApp real (con código de país, sin + ni espacios)
-// y el email real donde se reciben los pedidos.
-const WHATSAPP_NUMBER = "5491100000000";
-const CONTACT_EMAIL = "pedidos@ragy3d.com";
+// Datos de contacto donde llegan los pedidos.
+// El número va sin + ni espacios. En Argentina, los celulares llevan un 9
+// despues del 54 para que el link de WhatsApp funcione: 54 + 9 + 11 + numero.
+const WHATSAPP_NUMBER = "5491131986598";
+const CONTACT_EMAIL = "ragy3d@gmail.com";
 
 const CART_KEY = "ragy3d_cart";
 
