@@ -114,6 +114,7 @@ function icon(name) {
     lamp: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14 L44 14 L36 32 L28 32 Z"/><path d="M32 32 L32 50 M20 56 L44 56 L32 50 Z"/><path d="M20 14 L44 14" opacity=".6"/></svg>`,
     gear: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="32" cy="32" r="10"/><circle cx="32" cy="32" r="4" fill="currentColor" stroke="none"/><path d="M32 12 L32 18 M32 46 L32 52 M12 32 L18 32 M46 32 L52 32 M18 18 L22 22 M46 46 L42 42 M46 18 L42 22 M18 46 L22 42"/></svg>`,
     custom: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 8 L54 20 L54 44 L32 56 L10 44 L10 20 Z"/><path d="M32 8 L32 32 M32 32 L54 20 M32 32 L10 20 M32 32 L32 56" opacity=".5"/></svg>`,
+    image: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="14" width="48" height="36" rx="4"/><circle cx="22" cy="26" r="4"/><path d="M8 42 L22 31 L33 40 L44 29 L56 39"/></svg>`,
     box: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 6 L58 20 L58 44 L32 58 L6 44 L6 20 Z"/><path d="M32 6 L32 30 M6 20 L32 30 L58 20 M32 30 L32 58" opacity=".6"/></svg>`,
     empty: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="8" y="20" width="48" height="34" rx="4"/><path d="M8 28 L56 28 M20 20 L20 12 L44 12 L44 20"/><path d="M24 38 L40 46 M40 38 L24 46" opacity=".5"/></svg>`,
   };
