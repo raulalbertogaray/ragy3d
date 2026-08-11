@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ragy 3D — Impresión 3D del futuro</title>
+<meta name="description" content="Ragy 3D: piezas, figuras y prototipos impresos en 3D. Pedidos fáciles, diseño futurista." />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="bg-blobs"></div>
+<div class="bg-grid"></div>
+<div class="scanlines"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="logo"><span class="r3">RAGY</span><span class="d3">3D</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" data-page="index.html">Inicio</a></li>
+      <li><a href="catalogo.html" data-page="catalogo.html">Catálogo</a></li>
+      <li><a href="nosotros.html" data-page="nosotros.html">Nosotros y Contacto</a></li>
+      <li><a href="carrito.html" data-page="carrito.html" class="cart-link">
+        Mi pedido
+        <span class="cart-badge">0</span>
+      </a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menú">☰</button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="container">
+    <span class="eyebrow">Impresión 3D de nueva generación</span>
+    <h1>Le damos forma<br><span class="gradient-text">al futuro, capa por capa</span></h1>
+    <p class="lead">
+      En Ragy 3D transformamos ideas y archivos digitales en objetos reales.
+      Piezas, figuras, prototipos y diseños personalizados, impresos con
+      tecnología de punta y entregados a tu puerta.
+    </p>
+    <div class="hero-cta">
+      <a href="catalogo.html" class="btn btn-primary">Ver catálogo</a>
+      <a href="nosotros.html" class="btn btn-outline">Cómo pedimos e imprimimos</a>
+    </div>
+
+    <div class="hero-visual">
+      <svg viewBox="0 0 200 140" fill="none" stroke="url(#g1)" stroke-width="1.2" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="200" y2="140">
+            <stop offset="0%" stop-color="#00f6ff"/>
+            <stop offset="55%" stop-color="#ff2fd6"/>
+            <stop offset="100%" stop-color="#7b2ff7"/>
+          </linearGradient>
+        </defs>
+        <path d="M100 10 L180 50 L180 100 L100 130 L20 100 L20 50 Z"/>
+        <path d="M100 10 L100 70 M20 50 L100 70 L180 50 M100 70 L100 130"/>
+        <path d="M60 30 L60 90 M140 30 L140 90" opacity=".5"/>
+        <circle cx="100" cy="70" r="4" fill="#00f6ff" stroke="none"/>
+      </svg>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="num">+500</div><div class="label">Piezas entregadas</div></div>
+      <div class="stat"><div class="num">0.1mm</div><div class="label">Precisión de capa</div></div>
+      <div class="stat"><div class="num">24-72h</div><div class="label">Tiempo de impresión</div></div>
+      <div class="stat"><div class="num">100%</div><div class="label">Diseños a medida</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== POR QUÉ RAGY 3D ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Por qué elegirnos</span>
+      <h2>Tecnología, precisión<br>y diseño en cada pieza</h2>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/><path d="M12 2 L12 12 L21 7 M12 12 L3 7 M12 12 L12 22"/></svg>
+        </div>
+        <h3>Materiales premium</h3>
+        <p>PLA, PETG, resina y filamentos especiales para cada tipo de proyecto y acabado.</p>
+      </div>
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7 L12 12 L16 14"/></svg>
+        </div>
+        <h3>Entrega rápida</h3>
+        <p>La mayoría de las piezas se imprimen y despachan entre 24 y 72 horas.</p>
+      </div>
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20 L4 10 L12 4 L20 10 L20 20 Z"/><path d="M9 20 L9 14 L15 14 L15 20"/></svg>
+        </div>
+        <h3>Diseños a medida</h3>
+        <p>Enviá tu STL o contanos tu idea: la modelamos y la imprimimos para vos.</p>
+      </div>
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12 L21 12 M3 6 L21 6 M3 18 L21 18"/></svg>
+        </div>
+        <h3>Pedido simple</h3>
+        <p>Armá tu pedido en el catálogo y enviánoslo por WhatsApp o email en un click.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA final ===== -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="card text-center" style="padding: 60px 30px;">
+      <h2 class="mt-0">¿Listo para imprimir tu próxima idea?</h2>
+      <p style="max-width:520px;margin:0 auto 28px;">Explorá el catálogo, agregá lo que necesites a tu pedido y coordinalo en minutos.</p>
+      <a href="catalogo.html" class="btn btn-primary">Ir al catálogo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="font-size:1.1rem;"><span class="r3">RAGY</span><span class="d3">3D</span></a>
+        <p style="margin-top:14px;max-width:260px;">Impresión 3D futurista: piezas, figuras y prototipos hechos realidad.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sitio</h4>
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="carrito.html">Mi pedido</a>
+        <a href="nosotros.html">Nosotros y Contacto</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p>WhatsApp: +54 9 11 0000-0000</p>
+        <p>pedidos@ragy3d.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Ragy 3D. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

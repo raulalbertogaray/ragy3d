@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mi pedido — Ragy 3D</title>
+<meta name="description" content="Revisá tu pedido de Ragy 3D y confirmalo por WhatsApp o email." />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="bg-blobs"></div>
+<div class="bg-grid"></div>
+<div class="scanlines"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="logo"><span class="r3">RAGY</span><span class="d3">3D</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" data-page="index.html">Inicio</a></li>
+      <li><a href="catalogo.html" data-page="catalogo.html">Catálogo</a></li>
+      <li><a href="nosotros.html" data-page="nosotros.html">Nosotros y Contacto</a></li>
+      <li><a href="carrito.html" data-page="carrito.html" class="cart-link">
+        Mi pedido
+        <span class="cart-badge">0</span>
+      </a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menú">☰</button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <span class="eyebrow">Mi pedido</span>
+    <h1>Revisá y <span class="gradient-text">confirmá tu pedido</span></h1>
+  </div>
+</header>
+
+<section class="section" style="padding-top:40px;">
+  <div class="container">
+
+    <div class="empty-state" id="cart-empty" style="display:none;">
+      <div id="cart-empty-icon" style="display:flex;justify-content:center;margin-bottom:20px;"></div>
+      <h3>Todavía no agregaste productos</h3>
+      <p style="max-width:360px;margin:0 auto 24px;">Explorá el catálogo y sumá las piezas que quieras imprimir.</p>
+      <a href="catalogo.html" class="btn btn-primary">Ir al catálogo</a>
+    </div>
+
+    <div class="cart-layout">
+      <div>
+        <div id="cart-items"></div>
+      </div>
+
+      <div class="summary-box" id="cart-summary">
+        <h3 class="mt-0">Resumen</h3>
+        <div class="summary-row"><span>Productos</span><span id="cart-item-count">0</span></div>
+        <div class="summary-total"><span>Total estimado</span><span id="cart-total">$0</span></div>
+
+        <form id="checkout-form" onsubmit="return false;">
+          <div class="field">
+            <label for="checkout-name">Nombre y apellido</label>
+            <input type="text" id="checkout-name" placeholder="Tu nombre" />
+          </div>
+          <div class="field">
+            <label for="checkout-phone">Teléfono o email de contacto</label>
+            <input type="text" id="checkout-phone" placeholder="Para coordinar la entrega" />
+          </div>
+          <div class="field">
+            <label for="checkout-address">Dirección / forma de entrega</label>
+            <input type="text" id="checkout-address" placeholder="Retiro, envío, dirección..." />
+          </div>
+          <div class="field">
+            <label for="checkout-notes">Notas del pedido</label>
+            <textarea id="checkout-notes" rows="3" placeholder="Color, tamaño, archivo STL, etc."></textarea>
+          </div>
+
+          <div class="checkout-actions">
+            <button type="button" class="btn btn-whatsapp btn-block" onclick="sendOrderWhatsApp()">
+              Enviar por WhatsApp
+            </button>
+            <button type="button" class="btn btn-email btn-block" onclick="sendOrderEmail()">
+              Enviar por Email
+            </button>
+          </div>
+          <button type="button" class="btn btn-danger btn-block" style="margin-top:12px;" onclick="clearCart()">
+            Vaciar pedido
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="font-size:1.1rem;"><span class="r3">RAGY</span><span class="d3">3D</span></a>
+        <p style="margin-top:14px;max-width:260px;">Impresión 3D futurista: piezas, figuras y prototipos hechos realidad.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sitio</h4>
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="carrito.html">Mi pedido</a>
+        <a href="nosotros.html">Nosotros y Contacto</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p>WhatsApp: +54 9 11 0000-0000</p>
+        <p>pedidos@ragy3d.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Ragy 3D. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.getElementById("cart-empty-icon").innerHTML = icon("empty");
+</script>
+</body>
+</html>

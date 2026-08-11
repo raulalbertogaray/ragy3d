@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Catálogo — Ragy 3D</title>
+<meta name="description" content="Catálogo de piezas impresas en 3D de Ragy 3D. Agregá productos a tu pedido." />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="bg-blobs"></div>
+<div class="bg-grid"></div>
+<div class="scanlines"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="logo"><span class="r3">RAGY</span><span class="d3">3D</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" data-page="index.html">Inicio</a></li>
+      <li><a href="catalogo.html" data-page="catalogo.html">Catálogo</a></li>
+      <li><a href="nosotros.html" data-page="nosotros.html">Nosotros y Contacto</a></li>
+      <li><a href="carrito.html" data-page="carrito.html" class="cart-link">
+        Mi pedido
+        <span class="cart-badge">0</span>
+      </a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menú">☰</button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <span class="eyebrow">Catálogo</span>
+    <h1>Elegí tus piezas y<br><span class="gradient-text">armá tu pedido</span></h1>
+    <p style="max-width:560px;margin:14px auto 0;">Sumá productos a tu carrito con la cantidad que necesites. Después confirmás todo desde "Mi pedido".</p>
+  </div>
+</header>
+
+<section class="section" style="padding-top:40px;">
+  <div class="container">
+    <div class="filter-bar" id="filter-bar"></div>
+    <div class="grid" id="product-grid"></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="card text-center" style="padding:50px 30px;">
+      <h2 class="mt-0">¿No encontrás lo que buscás?</h2>
+      <p style="max-width:480px;margin:0 auto 24px;">Elegí "Prototipo a medida" en el catálogo o escribinos directamente contando tu idea.</p>
+      <a href="nosotros.html#contacto" class="btn btn-outline">Contactar</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="font-size:1.1rem;"><span class="r3">RAGY</span><span class="d3">3D</span></a>
+        <p style="margin-top:14px;max-width:260px;">Impresión 3D futurista: piezas, figuras y prototipos hechos realidad.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sitio</h4>
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="carrito.html">Mi pedido</a>
+        <a href="nosotros.html">Nosotros y Contacto</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p>WhatsApp: +54 9 11 0000-0000</p>
+        <p>pedidos@ragy3d.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Ragy 3D. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
